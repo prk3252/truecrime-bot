@@ -1,0 +1,17 @@
+{
+  "music_file": "music/track.mp3",
+  "video_seconds": 20,
+  "require_approval": true,
+  "privacy_status": "public",
+  "claude_model": "claude-sonnet-5-5",
+  "fonts": {
+    "regular": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "bold": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "bold_italic": "/usr/share/fonts/truetype/dejavu/DejaVuSans-BoldOblique.ttf"
+  },
+  "text_panel_height": 960,
+  "side_margin": 120,
+  "max_font_size": 52,
+  "min_font_size": 34,
+  "min_hook_score": 9
+}

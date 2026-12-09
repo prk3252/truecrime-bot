@@ -1,0 +1,39 @@
+name: Post 5x a day
+
+on:
+  schedule:
+    # times are UTC. These = 8:07am, 11:07am, 2:07pm, 5:07pm, 8:07pm New York (winter time)
+    - cron: "7 13 * * *"
+    - cron: "7 16 * * *"
+    - cron: "7 19 * * *"
+    - cron: "7 22 * * *"
+    - cron: "7 1 * * *"
+  workflow_dispatch: {}   # adds a "Run workflow" button for testing
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Write YouTube token
+        run: echo '${{ secrets.YOUTUBE_TOKEN_JSON }}' > token.json
+      - name: Draft new cases, then post the next approved one
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python bot.py draft
+          python bot.py post
+      - name: Save queue progress
+        run: |
+          git config user.name "post-bot"
+          git config user.email "post-bot@users.noreply.github.com"
+          git add cases.json drafts/
+          git diff --cached --quiet || git commit -m "bot: update queue"
+          git push
