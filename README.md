@@ -20,22 +20,19 @@ Make a new **private** repo on github.com and upload everything in this folder.
 **3. Get a Claude API key**
 Go to console.anthropic.com, open API Keys and create a key. It's billed separately from your Claude subscription, and each post costs about a cent.
 
-**4. Connect YouTube**
-1. Go to console.cloud.google.com and create a project.
-2. Under APIs & Services, open Library and enable **YouTube Data API v3**.
-3. Open the OAuth consent screen and choose External. Add yourself as a test user, then click **Publish app**. If you skip publishing, your login expires every 7 days.
-4. Under Credentials, choose Create OAuth client ID and pick **Desktop app**. Download the file and save it here as `client_secret.json`.
-5. On your own computer, run:
-   ```
-   pip install -r requirements.txt
-   python auth_youtube.py
-   ```
-   Sign in with the Google account that owns your channel. This creates `token.json`.
+**4. Connect YouTube through Make**
+The bot doesn't log in to YouTube itself. Videos uploaded by a home-made Google Cloud project are locked private until YouTube audits it, so a Make.com scenario does the upload instead.
+1. At make.com, create a scenario with these modules in order:
+   - **Webhooks > Custom webhook**: click Add, name it, and copy the webhook address.
+   - **HTTP > Get a file**: URL = `video_url` from the webhook.
+   - **YouTube > Upload a video**: connect your channel. Title = `title`, Description = `description`, Privacy = `privacy`, File = the file from the HTTP module, Made for kids = No.
+   - **Webhooks > Webhook response**: Status 200, Body `{"video_id": "<the ID from the YouTube module>"}`.
+2. Set the scenario to run immediately when data arrives, and turn it on.
 
 **5. Add secrets on GitHub**
 In your repo, open Settings, then Secrets and variables, then Actions, and click New repository secret. Add:
 - `ANTHROPIC_API_KEY`: your key from step 3
-- `YOUTUBE_TOKEN_JSON`: the whole contents of `token.json`
+- `MAKE_WEBHOOK_URL`: the webhook address from step 4
 
 **6. Test it**
 In the Actions tab, choose "Post 5x a day" and click **Run workflow**.
@@ -87,8 +84,7 @@ Formatting codes in the text:
 - `fonts`: to match Canva's look, download Open Sans from Google Fonts into `fonts/` and point these paths at the files
 
 ## Limits to know
-- **YouTube may set uploads to private at first.** YouTube makes videos uploaded through the API private until your Google Cloud project passes YouTube's API audit. Apply through the "YouTube API Services – Audit and Quota Extension" form.
-- **Quota:** the free YouTube quota allows about 6 uploads a day, so 5 fits.
+- **Make limits:** each post uses a few Make operations. Check that your Make plan's monthly operations cover about 150 posts a month.
 - **Music:** only use a track you have the rights to, such as one from YouTube Studio's Audio Library or one you bought a license for. A copyrighted song repeated on every video can get Content ID claims or strikes.
 - **Photos:** news and court photos usually belong to TV stations. Reposting them can get your videos taken down.
 - **Repetitive content:** YouTube doesn't pay out ad money for "mass-produced, repetitive" videos. Vary the cases and the writing.

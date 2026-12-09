@@ -22,18 +22,24 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
       - run: pip install -r requirements.txt
-      - name: Write YouTube token
-        run: echo '${{ secrets.YOUTUBE_TOKEN_JSON }}' > token.json
-      - name: Draft new cases, then post the next approved one
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: |
-          python bot.py draft
-          python bot.py post
-      - name: Save queue progress
-        run: |
+      - run: |
           git config user.name "post-bot"
           git config user.email "post-bot@users.noreply.github.com"
-          git add cases.json drafts/
-          git diff --cached --quiet || git commit -m "bot: update queue"
+      - name: Draft new cases
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python bot.py draft
+      - name: Save drafts (Make downloads the video from the repo)
+        run: |
+          git add cases.json drafts/ images/
+          git diff --cached --quiet || git commit -m "bot: new drafts"
+          git push
+      - name: Post the next approved video through Make
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        run: python bot.py post
+      - name: Save queue progress
+        run: |
+          git add cases.json
+          git diff --cached --quiet || git commit -m "bot: posted"
           git push

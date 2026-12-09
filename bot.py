@@ -264,29 +264,47 @@ def build(case):
 
 
 # ---------------------------------------------------------------- 4. upload
-def upload_youtube(mp4, text):
-    from google.oauth2.credentials import Credentials
-    from googleapiclient.discovery import build as gbuild
-    from googleapiclient.http import MediaFileUpload
+def video_url(mp4):
+    """Public link to the video in this GitHub repo, pinned to the current commit
+    so Make never gets an old cached copy."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "prk3252/truecrime-bot")
+    sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True,
+                         text=True, check=True).stdout.strip()
+    rel = Path(mp4).resolve().relative_to(ROOT.resolve()).as_posix()
+    return f"https://raw.githubusercontent.com/{repo}/{sha}/{rel}"
 
-    creds = Credentials.from_authorized_user_file(str(ROOT / "token.json"))
-    yt = gbuild("youtube", "v3", credentials=creds)
+
+def in_git(path):
+    """True if this exact file is committed, so GitHub can serve it to Make."""
+    rel = Path(path).resolve().relative_to(ROOT.resolve()).as_posix()
+    tracked = subprocess.run(["git", "ls-files", "--error-unmatch", rel], cwd=ROOT,
+                             capture_output=True).returncode == 0
+    clean = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", rel], cwd=ROOT).returncode == 0
+    return tracked and clean
+
+
+def upload_youtube(mp4, text, case_id):
+    """Hands the video to the Make scenario, which uploads it to YouTube.
+    Make's YouTube connection is a verified service, so uploads aren't locked private."""
+    import urllib.request
+    hook = os.environ["MAKE_WEBHOOK_URL"]
     text = add_hashtags(dict(text))  # in case the title was edited by hand
-    req = yt.videos().insert(
-        part="snippet,status",
-        body={
-            "snippet": {"title": text["title"][:100],
-                        "description": text["description"],
-                        "categoryId": "25"},  # News & Politics
-            "status": {"privacyStatus": CFG["privacy_status"],
-                       "selfDeclaredMadeForKids": False},
-        },
-        media_body=MediaFileUpload(str(mp4), mimetype="video/mp4", resumable=True),
-    )
-    resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
-    return "https://youtube.com/shorts/" + resp["id"]
+    payload = {
+        "case_id": case_id,
+        "video_url": video_url(mp4),
+        "title": text["title"][:100],
+        "description": text["description"],
+        "privacy": CFG["privacy_status"],
+    }
+    req = urllib.request.Request(hook, data=json.dumps(payload).encode(),
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        body = r.read().decode(errors="replace").strip()
+    try:  # the scenario's Webhook response sends back {"video_id": "..."}
+        vid = json.loads(body).get("video_id", "")
+    except ValueError:
+        vid = ""
+    return "https://youtube.com/shorts/" + vid if vid else "sent to Make (" + body[:60] + ")"
 
 
 # ---------------------------------------------------------------- commands
@@ -343,9 +361,11 @@ def cmd_post():
         print("Nothing approved to post. Queue is empty.")
         return
     mp4 = DRAFTS / f"{nxt['id']}.mp4"
-    if not mp4.exists():
-        mp4 = build(nxt)
-    nxt["url"] = upload_youtube(mp4, nxt["text"])
+    if not mp4.exists() or not in_git(mp4):
+        print(f"{nxt['id']}: video isn't committed to the repo yet, so Make can't fetch it. "
+              "Commit drafts/ and run again.")
+        return
+    nxt["url"] = upload_youtube(mp4, nxt["text"], nxt["id"])
     nxt["status"] = "posted"
     save_cases(cases)
     print("posted", nxt["id"], nxt["url"])
