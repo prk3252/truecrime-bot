@@ -1,13 +1,14 @@
 name: Post 5x a day
 
 on:
-  schedule:
-    # times are UTC. These = 8:07am, 11:07am, 2:07pm, 5:07pm, 8:07pm New York (winter time)
-    - cron: "7 13 * * *"
-    - cron: "7 16 * * *"
-    - cron: "7 19 * * *"
-    - cron: "7 22 * * *"
-    - cron: "7 1 * * *"
+  # PAUSED until the Canva video step is ready. Remove the # to turn it back on.
+  # schedule:
+  #   # times are UTC. These = 8:07am, 11:07am, 2:07pm, 5:07pm, 8:07pm New York (winter time)
+  #   - cron: "7 13 * * *"
+  #   - cron: "7 16 * * *"
+  #   - cron: "7 19 * * *"
+  #   - cron: "7 22 * * *"
+  #   - cron: "7 1 * * *"
   workflow_dispatch: {}   # adds a "Run workflow" button for testing
 
 permissions:
