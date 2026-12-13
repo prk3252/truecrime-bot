@@ -304,7 +304,7 @@ def upload_youtube(mp4, text, case_id):
     with urllib.request.urlopen(req, timeout=300) as r:
         body = r.read().decode(errors="replace").strip()
     try:  # the scenario's Webhook response sends back {"video_id": "..."}
-        vid = json.loads(body).get("video_id", "")
+        vid = str(json.loads(body).get("video_id", "")).strip()
     except ValueError:
         vid = ""
     return "https://youtube.com/shorts/" + vid if vid else "sent to Make (" + body[:60] + ")"
