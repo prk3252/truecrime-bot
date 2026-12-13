@@ -4,7 +4,7 @@
     "court": "Cuyahoga County Court of Common Pleas, Ohio",
     "case_name": "State of Ohio v. Mackenzie Shirilla",
     "outcome": "sentenced",
-    "decided": "2023-08-21",
+    "decided": "2023-08-31",
     "source_url": "https://www.nbcnews.com/news/us-news/hell-wheels-teen-killed-boyfriend-friend-crash-sentenced-15-years-life-rcna100928",
     "facts": [
       "Mackenzie Shirilla, then 17, crashed her Toyota Camry into a brick building in Strongsville, Ohio (a Cleveland suburb) around 5:30 a.m. on July 31, 2022.",
@@ -15,7 +15,14 @@
       "On Aug. 14, 2023, after a bench trial, she was found guilty on 12 counts, including murder.",
       "She was sentenced to two concurrent life sentences, with parole eligibility after 15 years (15 years to life)."
     ],
-    "status": "pending",
-    "image_search": "Cuyahoga County Justice Center Cleveland"
+    "status": "needs_canva",
+    "image_search": "Cuyahoga County Justice Center Cleveland",
+    "text": {
+      "court_case": true,
+      "overlay": "In **2022** in Strongsville, Ohio, 17-year-old ***Mackenzie Shirilla*** drove her car into a brick building at about **100 mph**. Her boyfriend ***Dominic Russo***, 20, and his friend ***Davion Flanagan***, 19, were killed. At trial, prosecutors showed video of the car **speeding up with no sign of slowing**. A Cuyahoga County judge found her __guilty of murder__ and sentenced her to __15 years to life__. Accident or murder? The judge decided. **Follow for more!**",
+      "title": "100 mph crash killed 2. The judge called it murder #shorts #viral #news #crime #law #court",
+      "description": "In 2022, Mackenzie Shirilla, 17, crashed into a building in Strongsville, Ohio at about 100 mph, killing Dominic Russo and Davion Flanagan. After a 2023 bench trial in the Cuyahoga County Court of Common Pleas, she was found guilty of murder and sentenced to 15 years to life.\n\nSource: https://www.nbcnews.com/news/us-news/hell-wheels-teen-killed-boyfriend-friend-crash-sentenced-15-years-life-rcna100928\n\n#shorts #viral #news #crime #law #court"
+    },
+    "image_used": "drafts/shirilla_card.png"
   }
 ]

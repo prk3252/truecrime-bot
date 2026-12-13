@@ -9,6 +9,9 @@ on:
   #   - cron: "7 19 * * *"
   #   - cron: "7 22 * * *"
   #   - cron: "7 1 * * *"
+  push:                   # runs when the Claude task saves a Canva video link
+    branches: [main]
+    paths: [cases.json]
   workflow_dispatch: {}   # adds a "Run workflow" button for testing
 
 permissions:
@@ -21,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
       - run: pip install -r requirements.txt
       - run: |
           git config user.name "post-bot"
@@ -30,6 +33,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python bot.py draft
+      - name: Download finished Canva videos
+        run: python bot.py fetch
       - name: Save drafts (Make downloads the video from the repo)
         run: |
           git add cases.json drafts/ images/

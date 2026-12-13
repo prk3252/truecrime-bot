@@ -2,7 +2,10 @@
 True-crime Shorts bot.
 
   python bot.py draft     -> Claude writes the text for every "pending" case and
-                             renders a preview video into drafts/ (status -> "drafted")
+                             draws the post picture into drafts/ (status -> "needs_canva")
+  (Claude scheduled task)  -> puts the picture into a copy of the Canva design, exports
+                             it, saves the link (status -> "exported")
+  python bot.py fetch     -> downloads the Canva video into drafts/ (status -> "drafted")
   python bot.py approve ID-> mark a reviewed draft as ready to post
   python bot.py post      -> uploads the NEXT ready post to YouTube Shorts
   python bot.py render ID -> re-render one case's video from its saved text (after edits)
@@ -324,6 +327,7 @@ def cmd_draft():
                 print(f"rejected {c['id']}: {c['rejected_because']}")
                 continue
             from case_images import get_case_image
+            DRAFTS.mkdir(exist_ok=True)
             photo, credit = get_case_image(c, ROOT, DRAFTS)
             c["image_used"] = str(Path(photo).relative_to(ROOT))
             if credit:  # Creative Commons licenses require this credit
@@ -333,9 +337,10 @@ def cmd_draft():
                 c["status"] = "needs_work"  # never posted until you fix it
                 print(f"{c['id']}: hook only scored {text['hook_score']}/10, not posting")
                 continue
-            mp4 = build(c)
-            c["status"] = "drafted" if CFG["require_approval"] else "approved"
-            print(f"drafted {c['id']}: {mp4}")
+            png = DRAFTS / f"{c['id']}.png"
+            render_image(c["text"]["overlay"], ROOT / c["image_used"], png)
+            c["status"] = "needs_canva"  # the Claude scheduled task turns it into a Canva video
+            print(f"drew {c['id']}: {png} (waiting for the Canva video)")
     save_cases(cases)
 
 
@@ -351,6 +356,31 @@ def cmd_approve(case_id):
 def cmd_render(case_id):
     c = next(c for c in load_cases() if c["id"] == case_id)
     print(build(c))
+
+
+def cmd_fetch():
+    """Downloads each Canva export (link saved by the Claude scheduled task) into drafts/ID.mp4.
+    Canva's links expire after about 4 hours, so this runs right after the link is saved."""
+    import urllib.request
+    cases = load_cases()
+    for c in cases:
+        if c.get("status") != "exported" or not c.get("canva_export_url"):
+            continue
+        mp4 = DRAFTS / f"{c['id']}.mp4"
+        try:
+            with urllib.request.urlopen(c["canva_export_url"], timeout=120) as r:
+                mp4.write_bytes(r.read())
+        except Exception as e:
+            print(f"{c['id']}: couldn't download the Canva video ({e}); it will be remade")
+            c["status"], c["canva_export_url"] = "needs_canva", ""
+            continue
+        c.pop("canva_export_url", None)
+        if c.get("approved_early"):
+            c["status"] = "approved"
+        else:
+            c["status"] = "drafted" if CFG["require_approval"] else "approved"
+        print(f"downloaded {c['id']}: {mp4} ({mp4.stat().st_size} bytes), status {c['status']}")
+    save_cases(cases)
 
 
 def cmd_post():
@@ -373,6 +403,6 @@ def cmd_post():
 
 if __name__ == "__main__":
     cmd, *args = sys.argv[1:] or ["help"]
-    {"draft": cmd_draft, "post": cmd_post,
+    {"draft": cmd_draft, "fetch": cmd_fetch, "post": cmd_post,
      "approve": lambda: cmd_approve(args[0]),
      "render": lambda: cmd_render(args[0])}.get(cmd, lambda: print(__doc__))()
