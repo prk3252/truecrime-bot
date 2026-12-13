@@ -132,16 +132,23 @@ def get_case_image(case, root, out_dir):
     if own and (Path(root) / own).exists():
         return Path(root) / own, None
 
-    query = case.get("image_search") or case.get("court", "")
-    if query:
+    # Try the most case-specific place first (crime scene area, landmark, town),
+    # then the courthouse. Queries name places, never people.
+    queries = list(case.get("image_searches") or [])
+    if case.get("image_search"):
+        queries.append(case["image_search"])
+    if case.get("court"):
+        queries.append(case["court"])
+    for query in dict.fromkeys(q for q in queries if q):
         try:
             hit = search_commons(query)
             if hit:
                 path = Path(root) / "images" / f"{case['id']}_commons.jpg"
                 Image.open(io.BytesIO(_get(hit["url"]))).convert("RGB").save(path, quality=92)
+                print(f"  photo for {case['id']} from query: {query}")
                 return path, hit["credit"]
-        except Exception as e:  # network trouble -> fall back to the card
-            print(f"  (Commons search failed for {case['id']}: {e})")
+        except Exception as e:  # network trouble -> try the next query
+            print(f"  (Commons search failed for {case['id']} / {query}: {e})")
 
     path = Path(out_dir) / f"{case['id']}_card.png"
     case_card(case, path)
