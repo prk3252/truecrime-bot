@@ -79,5 +79,29 @@
     "canva_design_id": "DAHdkhMzrvY",
     "post_attempts": 4,
     "url": "https://youtube.com/shorts/vQ1JC4VEDQ0"
+  },
+  {
+    "id": "mccullagh",
+    "court": "Crown Court in Northern Ireland, Belfast (Laganside Courthouse), UK",
+    "case_name": "The King v Stephen McCullagh",
+    "outcome": "sentenced",
+    "decided": "2026-06-03",
+    "image": "images/mccullagh.jpg",
+    "image_used": "images/mccullagh.jpg",
+    "source_url": "https://www.irishtimes.com/crime-law/courts/2026/06/03/stephen-mccullagh-ordered-to-serve-31-years-for-murder-of-natalie-mcnally/",
+    "facts": [
+      "Natalie McNally, 32, was 15 weeks pregnant when she was stabbed in her home in Lurgan, Co Armagh, on 18 December 2022.",
+      "Her partner, YouTuber Stephen McCullagh, 36, of Lisburn, staged a fake YouTube gaming livestream as an alibi.",
+      "Police showed the livestream footage had been pre-recorded several days earlier.",
+      "In March 2026 a jury took two hours to unanimously find him guilty of murder; the life sentence is mandatory.",
+      "On 3 June 2026 at Belfast Crown Court, Mr Justice Kinney called it a 'brutal and senseless murder' and set a minimum term of 31 years."
+    ],
+    "text": {
+      "court_case": true,
+      "overlay": "***December 18, 2022.*** Lurgan, Northern Ireland. ***Natalie McNally***, 32 and **15 weeks pregnant**, is stabbed in her own home. Her boyfriend, YouTuber ***Stephen McCullagh***, has an alibi: he was **livestreaming video games** that night. But the stream was **pre-recorded days earlier**. A jury took **two hours** to find him __guilty of murder__. At Belfast Crown Court, the judge called it a **\"brutal and senseless murder\"** and set __life with at least 31 years__. Would you have fallen for it? **Subscribe for more!**",
+      "title": "His livestream alibi was fake. She was pregnant. #shorts #viral #news #crime #law #court",
+      "description": "Natalie McNally, 32, was murdered at her home in Lurgan, Northern Ireland, in December 2022 while 15 weeks pregnant. Her partner, YouTuber Stephen McCullagh, staged a fake livestream as an alibi. A jury convicted him of murder in March 2026, and in June 2026 Belfast Crown Court ordered him to serve at least 31 years of a life sentence.\n\nSource: https://www.irishtimes.com/crime-law/courts/2026/06/03/stephen-mccullagh-ordered-to-serve-31-years-for-murder-of-natalie-mcnally/\n\n#shorts #viral #news #crime #law #court"
+    },
+    "status": "needs_canva"
   }
 ]
