@@ -51,5 +51,28 @@
     "status": "skipped",
     "image_used": "images/richins_commons.jpg",
     "rejected_because": "already covered on the channel"
+  },
+  {
+    "id": "gilgo",
+    "court": "Suffolk County Court, Riverhead, New York",
+    "case_name": "People of the State of New York v. Rex Heuermann",
+    "outcome": "sentenced",
+    "decided": "2026-06-17",
+    "image_search": "Riverhead New York courthouse Suffolk County",
+    "source_url": "https://www.pbs.org/newshour/nation/rex-heuermann-sentenced-to-life-in-prison-for-new-yorks-gilgo-beach-serial-killings",
+    "facts": [
+      "Rex Heuermann, 62, a Manhattan architect from Massapequa Park, Long Island, led a double life.",
+      "Women, many of them sex workers, were killed over a 17-year span; most remains were found along Ocean Parkway near Gilgo Beach.",
+      "He admitted he strangled all eight victims, used burner phones to contact them, and wrapped bodies in burlap.",
+      "On April 8, 2026, in Suffolk County Court in Riverhead, he pleaded guilty to murdering seven women and admitted killing an eighth.",
+      "On June 17, 2026, Judge Timothy Mazzei called him a coward and sentenced him to consecutive life sentences without parole."
+    ],
+    "text": {
+      "court_case": true,
+      "overlay": "For **17 years**, women vanished on Long Island. Their remains turned up along **Ocean Parkway** near ***Gilgo Beach***. The killer: ***Rex Heuermann***, a **Manhattan architect** living a **double life** in Massapequa Park. He used **burner phones** and wrapped bodies in **burlap**. In April 2026 he __pleaded guilty to seven murders__ and admitted an eighth. The judge called him **\"a coward\"** and sentenced him to __life without parole__. How did he hide it for so long? **Subscribe for more!**",
+      "title": "Architect by day. Gilgo Beach killer for 17 years #shorts #viral #news #crime #law #court",
+      "description": "Long Island architect Rex Heuermann pleaded guilty in April 2026 to murdering seven women and admitted killing an eighth in the Gilgo Beach serial killings. On June 17, 2026, Suffolk County Judge Timothy Mazzei sentenced him to life in prison without parole.\n\nSource: https://www.pbs.org/newshour/nation/rex-heuermann-sentenced-to-life-in-prison-for-new-yorks-gilgo-beach-serial-killings\n\n#shorts #viral #news #crime #law #court"
+    },
+    "status": "needs_picture"
   }
 ]
