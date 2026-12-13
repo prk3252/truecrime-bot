@@ -106,5 +106,40 @@
     "canva_design_id": "DAHdnpJtXqY",
     "approved_early": true,
     "url": "https://youtube.com/shorts/Q0vqTgaU6P4"
+  },
+  {
+    "id": "caneiro",
+    "court": "Superior Court of New Jersey, Law Division, Monmouth County (Freehold), USA",
+    "case_name": "State of New Jersey v. Paul Caneiro",
+    "outcome": "sentenced",
+    "decided": "2026-05-19",
+    "image": "images/caneiro.jpg",
+    "image_searches": [
+      "Colts Neck New Jersey"
+    ],
+    "image_search": "Monmouth County Courthouse Freehold",
+    "source_url": "https://wtop.com/national/2026/02/new-jersey-man-found-guilty-of-killing-brother-and-his-family-then-lighting-fires-to-cover-it-up/",
+    "youtube_evidence": {
+      "note": "Owner pre-selected this case. Court TV livestreamed the whole trial and posted dozens of clips (e.g. 'The Mansion Murders Trial: Watch the Verdict!', Court TV, https://www.courttv.com/title/the-mansion-murders-trial-watch-the-verdict/; Vinnie Politan Investigates episodes). Exact YouTube view counts could not be read this run (YouTube pages unreachable from the bot session).",
+      "urls": [
+        "https://www.courttv.com/title/the-mansion-murders-trial-watch-the-verdict/",
+        "https://m.youtube.com/watch?v=jyAHQHGXe1A"
+      ]
+    },
+    "facts": [
+      "On November 20, 2018, Keith Caneiro, 50, his wife Jennifer, 45, and their children Jesse, 11, and Sophia, 8, were killed at their home in Colts Neck, New Jersey (AP, ABC7).",
+      "Keith was shot outside the burning mansion; Jennifer was shot and stabbed inside, and both children were stabbed.",
+      "The same day a fire was set at the Ocean Township home of Keith's brother and business partner, Paul Caneiro; his wife and children escaped.",
+      "Prosecutors said the motive was money: Keith had discovered Paul was stealing from their businesses.",
+      "On February 13, 2026, a Monmouth County jury found Paul Caneiro, 59, guilty on all counts, including four murders and two aggravated arsons, after a two-month trial.",
+      "On May 19, 2026, Judge Marc LeMieux sentenced him to four consecutive life terms without parole (NBC New York, CBS New York, News 12)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**November 20, 2018.** Colts Neck, New Jersey. A mansion is **on fire**. Outside, ***Keith Caneiro***, 50, has been **shot**. Inside, his wife ***Jennifer***, 45, and their children ***Jesse***, 11, and ***Sophia***, 8, have been **stabbed**. The same day, a fire breaks out at the home of Keith's brother, ***Paul Caneiro***. Prosecutors said the motive was **money**. In February 2026, a jury at the Superior Court of New Jersey in Monmouth County, USA, found Paul __guilty on all counts__. Sentence: __four consecutive life terms without parole__. Would you have suspected him? **Subscribe for more!**",
+      "title": "Four killed, two homes burned, one brother #shorts #viral #news #crime #law #court",
+      "description": "A jury at the Superior Court of New Jersey in Monmouth County, USA, convicted Paul Caneiro in February 2026 of murdering his brother Keith, Keith's wife Jennifer and their children Jesse and Sophia at their Colts Neck home on November 20, 2018. On May 19, 2026, he was sentenced to four consecutive life terms without parole.\n\nSource: https://wtop.com/national/2026/02/new-jersey-man-found-guilty-of-killing-brother-and-his-family-then-lighting-fires-to-cover-it-up/\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
