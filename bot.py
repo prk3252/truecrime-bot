@@ -70,7 +70,7 @@ Return JSON only, with these keys:
   happened, the key evidence, the verdict and sentence. Mark emphasis with
   **bold** for a few key words, ***bold italic*** for the person's name, and
   __underlined bold italic__ for the outcome phrase. End with a one-line teaser
-  question that is true to the facts, then "**Follow for more!**"
+  question that is true to the facts, then "**Subscribe for more!**"
 "title": a short YouTube title, under 55 characters, with NO hashtags
 "description": 2-3 factual sentences, then "Source: {source}". NO hashtags.
 """
