@@ -1,7 +1,7 @@
 {
   "music_file": "music/track.mp3",
   "video_seconds": 20,
-  "require_approval": false,
+  "require_approval": true,
   "privacy_status": "public",
   "claude_model": "claude-sonnet-5-5",
   "fonts": {
