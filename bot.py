@@ -358,6 +358,30 @@ def cmd_render(case_id):
     print(build(c))
 
 
+def cmd_picture():
+    """For cases marked "needs_picture": find a freely licensed photo (or your own),
+    draw the post picture, and hand it to the Canva step. Runs on GitHub, which can
+    reach Wikimedia Commons."""
+    from case_images import get_case_image
+    cases = load_cases()
+    for c in cases:
+        if c.get("status") != "needs_picture":
+            continue
+        DRAFTS.mkdir(exist_ok=True)
+        photo, credit = get_case_image(c, ROOT, DRAFTS)
+        c["image_used"] = str(Path(photo).relative_to(ROOT))
+        desc = c["text"]["description"]
+        if credit and credit not in desc:
+            tags = " ".join(MUST_TAGS + EXTRA_TAGS)
+            desc = desc.replace("\n\n" + tags, "").rstrip() + "\n\n" + credit
+            c["text"]["description"] = desc
+            c["text"] = add_hashtags(c["text"])
+        render_image(c["text"]["overlay"], ROOT / c["image_used"], DRAFTS / f"{c['id']}.png")
+        c["status"] = "needs_canva"
+        print(f"picture for {c['id']}: {c['image_used']} ({'credit added' if credit else 'no credit needed'})")
+    save_cases(cases)
+
+
 def cmd_fetch():
     """Downloads each Canva export (link saved by the Claude scheduled task) into drafts/ID.mp4.
     Canva's links expire after about 4 hours, so this runs right after the link is saved."""
@@ -403,6 +427,6 @@ def cmd_post():
 
 if __name__ == "__main__":
     cmd, *args = sys.argv[1:] or ["help"]
-    {"draft": cmd_draft, "fetch": cmd_fetch, "post": cmd_post,
+    {"draft": cmd_draft, "picture": cmd_picture, "fetch": cmd_fetch, "post": cmd_post,
      "approve": lambda: cmd_approve(args[0]),
      "render": lambda: cmd_render(args[0])}.get(cmd, lambda: print(__doc__))()

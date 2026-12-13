@@ -33,6 +33,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python bot.py draft
+      - name: Find case photos and draw post pictures
+        run: python bot.py picture
       - name: Download finished Canva videos
         run: python bot.py fetch
       - name: Save drafts (Make downloads the video from the repo)
