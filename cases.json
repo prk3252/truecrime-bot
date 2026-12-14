@@ -169,7 +169,7 @@
       "On April 13, 2015, Judge Sherry Stephens sentenced Arias to life in prison without parole (NBC News, WSLS/AP).",
       "In March 2020 the Arizona Court of Appeals upheld the conviction and sentence, and the Arizona Supreme Court declined review in November 2020."
     ],
-    "status": "approved",
+    "status": "posted",
     "text": {
       "court_case": true,
       "overlay": "**June 4, 2008.** Mesa, Arizona. ***Travis Alexander***, 30, is killed at home. Five days later, friends find his body **in the shower**: **nearly 30 stab wounds**, a **slit throat** and a **gunshot** to the head. Photos from that day, found at the scene, show him with his ex-girlfriend, ***Jodi Arias***. In May 2013, a jury at the Maricopa County Superior Court in Arizona, USA, found her __guilty of first-degree murder__. Two juries deadlocked on death. Sentence: __life without parole__. What did those photos reveal? **Subscribe for more!**",
@@ -178,7 +178,8 @@
     },
     "image_used": "images/arias.jpg",
     "canva_design_id": "DAHdtJKUDI0",
-    "image": "images/arias.jpg"
+    "image": "images/arias.jpg",
+    "url": "https://youtube.com/shorts/0WcAq6DV8NU"
   },
   {
     "id": "dippolito",
