@@ -397,7 +397,7 @@
       "On October 18, 2010, he pleaded guilty to all 88 charges, including two counts of first-degree murder (CBC).",
       "On October 21, 2010, the Ontario Superior Court in Belleville sentenced him to two life terms with no parole for 25 years (CBC, AP)."
     ],
-    "status": "approved",
+    "status": "posted",
     "text": {
       "court_case": true,
       "overlay": "**February 4, 2010.** Ontario, Canada. Police stop drivers near the home of missing ***Jessica Lloyd***, 27. One car's **tires match tracks** found near her house. The driver: ***Colonel Russell Williams***, commander of a major air force base, a pilot who had **flown the Queen**. Three days later, under questioning, **he confesses** to killing Lloyd and ***Cpl. Marie-France Comeau***, 38. At the Ontario Superior Court, he __pleads guilty to 88 charges__ and gets __two life sentences__, no parole for 25 years. Would you have suspected him? **Subscribe for more!**",
@@ -406,7 +406,8 @@
     },
     "image_used": "images/williams.jpg",
     "canva_design_id": "DAHeC5R0pfw",
-    "image": "images/williams.jpg"
+    "image": "images/williams.jpg",
+    "url": "https://youtube.com/shorts/S4YJsSlJD8A"
   },
   {
     "id": "cilliers",
