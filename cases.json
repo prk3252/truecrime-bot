@@ -436,7 +436,7 @@
       "A first trial ended without a verdict; a second jury convicted him of two counts of attempted murder (judge's sentencing remarks).",
       "On June 15, 2018, Winchester Crown Court sentenced him to life with a minimum of 18 years (judge's sentencing remarks, NPR)."
     ],
-    "status": "approved",
+    "status": "posted",
     "text": {
       "court_case": true,
       "overlay": "**Easter Sunday, 2015.** Netheravon, England. ***Victoria Cilliers*** jumps from about **3,800 feet**. Her main parachute fails. **Then her reserve fails too.** She hits the ground with a broken pelvis, ribs and vertebrae, and **survives**. The day before, her husband, army sergeant ***Emile Cilliers***, had **sabotaged both parachutes**. A week earlier, he had caused a **gas leak** at their home. He expected a **£120,000** insurance payout. Winchester Crown Court, UK: __guilty of two attempted murders__, __life, minimum 18 years__. Could you survive that fall? **Subscribe for more!**",
@@ -445,7 +445,8 @@
     },
     "image_used": "images/cilliers.jpg",
     "canva_design_id": "DAHeCymta3g",
-    "image": "images/cilliers.jpg"
+    "image": "images/cilliers.jpg",
+    "url": "https://youtube.com/shorts/Z4iilarYG0Q"
   },
   {
     "id": "lazarus",
