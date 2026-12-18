@@ -472,7 +472,7 @@
       "A jury convicted her of first-degree murder in March 2012; on May 11, 2012 she was sentenced to 27 years to life (AP via Fox News, CBS).",
       "The conviction was upheld in 2015; a parole grant was rescinded in October 2024 and parole was denied again in October 2026 (MyNewsLA, ABC News/AP)."
     ],
-    "status": "approved",
+    "status": "posted",
     "text": {
       "court_case": true,
       "overlay": "**February 24, 1986.** Nurse ***Sherri Rasmussen***, married just three months, is **shot dead** in her Los Angeles home. Detectives suspect burglars. The case goes cold. But the killer left a **bite mark** on her arm. **23 years later**, undercover officers grab a **discarded cup**, and the DNA matches. The suspect is **one of their own**: LAPD detective ***Stephanie Lazarus***, the husband's ex-lover. Los Angeles County Superior Court, USA: __guilty of first-degree murder__, __27 years to life__. How did she hide it so long? **Subscribe for more!**",
@@ -481,6 +481,7 @@
     },
     "image_used": "images/lazarus.jpg",
     "canva_design_id": "DAHeGgpOqw8",
-    "image": "images/lazarus.jpg"
+    "image": "images/lazarus.jpg",
+    "url": "https://youtube.com/shorts/DlUSQWlnn8I"
   }
 ]
