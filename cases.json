@@ -513,13 +513,14 @@
       "On May 9, 1988, a jury in Seattle found her guilty on all counts (Wikipedia, History.com).",
       "She received two 90-year sentences, for the deaths of Bruce Nickell and Sue Snow; her later appeals and a 2022 compassionate-release request were denied (Wikipedia, History.com)."
     ],
-    "status": "needs_picture",
+    "status": "needs_canva",
     "text": {
       "court_case": true,
       "overlay": "**June 1986**, Washington State. ***Bruce Nickell*** takes **Excedrin capsules**, collapses and dies. Six days later, bank manager ***Sue Snow*** takes two capsules and dies too. The capsules held **cyanide**. Investigators found flecks of an **aquarium algae killer** inside, the same product his wife ***Stella Nickell*** had bought. She held **insurance** on Bruce's life. U.S. District Court, Seattle, USA: __guilty on all five counts__, __two 90-year sentences__. Would you ever trust a pill bottle again? **Subscribe for more!**",
       "title": "Cyanide in the Excedrin killed two people #shorts #viral #news #crime #law #court",
-      "description": "On May 9, 1988, a federal jury in the U.S. District Court for the Western District of Washington in Seattle, USA, found Stella Nickell guilty of five counts of product tampering. Cyanide-laced Excedrin capsules had killed her husband Bruce Nickell and bank manager Sue Snow in June 1986, and she received two 90-year sentences.\n\nSource: https://www.history.com/this-day-in-history/may-9/woman-convicted-for-tampering-with-excedrin\n\n#shorts #viral #news #crime #law #court"
-    }
+      "description": "On May 9, 1988, a federal jury in the U.S. District Court for the Western District of Washington in Seattle, USA, found Stella Nickell guilty of five counts of product tampering. Cyanide-laced Excedrin capsules had killed her husband Bruce Nickell and bank manager Sue Snow in June 1986, and she received two 90-year sentences.\n\nSource: https://www.history.com/this-day-in-history/may-9/woman-convicted-for-tampering-with-excedrin\n\nPhoto: \"Seattle-Harborview-Medical-Center-seen-from-Columbia-Center-2329.jpg\" by Vmenkov, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seattle-Harborview-Medical-Center-seen-from-Columbia-Center-2329.jpg)\n\n#shorts #viral #news #crime #law #court"
+    },
+    "image_used": "images/nickell_commons.jpg"
   },
   {
     "id": "anderson",
@@ -548,12 +549,13 @@
       "On June 6, 2025, a jury found Anderson guilty of first-degree intentional homicide, mutilating a corpse and arson (Wikipedia, AP).",
       "On August 1, 2025, Milwaukee County Circuit Judge Laura Crivello sentenced him to life in prison without the possibility of parole (AP via ABC7, CBS News)."
     ],
-    "status": "needs_picture",
+    "status": "needs_canva",
     "text": {
       "court_case": true,
       "overlay": "**April 1, 2024.** Milwaukee, Wisconsin. ***Sade Robinson***, a **19-year-old** college student, goes on a date with ***Maxwell Anderson***. The next day, a passerby finds a **severed leg** in **Warnimont Park** on Lake Michigan. Surveillance video showed her car arriving at that shoreline park. Her car was found **torched**. More remains washed up on beaches, one as far as **Waukegan, Illinois**. Milwaukee County Circuit Court, USA: __guilty of first-degree intentional homicide__, __life without parole__. What would you have done on that date? **Subscribe for more!**",
       "title": "A first date ended with a leg in a park #shorts #viral #news #crime #law #court",
       "description": "On August 1, 2025, Milwaukee County Circuit Court in Wisconsin, USA, sentenced Maxwell Anderson to life in prison without the possibility of parole. A jury had found him guilty in June 2025 of first-degree intentional homicide, mutilating a corpse and arson in the April 2024 killing of 19-year-old college student Sade Robinson.\n\nSource: https://abc7chicago.com/post/milwaukee-wi-man-maxwell-anderson-sentenced-life-prison-dismembering-sade-robinson-19-arm-washed-il-beach/17396001/\n\n#shorts #viral #news #crime #law #court"
-    }
+    },
+    "image_used": "drafts/anderson_card.png"
   }
 ]
