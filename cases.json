@@ -666,13 +666,14 @@
       "On December 18, 2014, after a 12-week trial, a jury convicted Bashara of first-degree murder and conspiracy to commit murder (Wayne County Prosecutor's Office, Wikipedia).",
       "On January 15, 2015, Wayne County Circuit Judge Vonda Evans sentenced him to life in prison without parole; his later bids for a new trial were denied, and he died in prison in August 2020 (CBS News, Fox News/AP, Wikipedia)."
     ],
-    "status": "needs_canva",
+    "status": "skipped",
     "text": {
       "court_case": true,
       "overlay": "**January 25, 2012.** Detroit, Michigan. ***Jane Bashara***, **56**, is found dead in the back of her own **Mercedes** in an alley. She had been **strangled**. Her husband, ***Bob Bashara***, had reported her missing the night before. Handyman ***Joseph Gentz*** pleaded guilty and testified Bashara **paid him to kill her**. Then Bashara admitted trying to have **Gentz killed** too. Wayne County Circuit Court, USA: __guilty of first-degree murder__, __life without parole__. Who would you have believed? **Subscribe for more!**",
       "title": "He reported his wife missing. Then the handyman talked #shorts #viral #news #crime #law #court",
       "description": "On January 15, 2015, the Wayne County Circuit Court in Detroit, Michigan, USA, sentenced Bob Bashara to life in prison without parole. A jury had found him guilty of first-degree murder in the 2012 strangling of his wife, Jane Bashara, after handyman Joseph Gentz pleaded guilty and testified that Bashara paid him to kill her.\n\nSource: https://www.cbsnews.com/amp/news/bob-bashara-michigan-bondage-master-gets-life-in-prison-in-wifes-death\n\nPhoto: \"Policemen of Grosse Pointe Park in 1957.jpg\" by Gary Mitchell, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Policemen_of_Grosse_Pointe_Park_in_1957.jpg)\n\n#shorts #viral #news #crime #law #court"
     },
-    "image_used": "images/bashara_commons.jpg"
+    "image_used": "images/bashara_commons.jpg",
+    "rejected_because": "No suitable place photo on Wikimedia Commons after 2 tries: 'Detroit east side alley' returned a photo of Windsor, Ontario (wrong city/country); 'Grosse Pointe Park, Michigan' returned a 1957 photo of police officers (people as main subject). Owner can add images/bashara.jpg and set status back to needs_picture."
   }
 ]
