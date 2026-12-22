@@ -702,14 +702,15 @@
       "On August 30, 2012, Judge Edward Hogshire sentenced him to 23 years in prison (NBC News/AP, Bloomberg, Wikipedia).",
       "The Court of Appeals of Virginia upheld the conviction, the Supreme Court of Virginia declined his appeal in 2014, and the U.S. Supreme Court refused to hear it on October 5, 2015 (CBS Baltimore/AP, WTVR)."
     ],
-    "status": "needs_canva",
+    "status": "skipped",
     "text": {
       "court_case": true,
       "overlay": "**May 3, 2010.** Charlottesville, Virginia. University of Virginia lacrosse player ***Yeardley Love***, **22**, is found dead in her apartment. Prosecutors said her ex-boyfriend, UVA lacrosse player ***George Huguely V***, **kicked in her bedroom door** and **slammed her head against the wall**. He also stole a **computer** from her apartment. Charlottesville Circuit Court, USA: __guilty of second-degree murder__ and grand larceny, __23 years in prison__. The U.S. Supreme Court refused to hear his appeal. Was 23 years enough? **Subscribe for more!**",
       "title": "Two UVA lacrosse players. One kicked-in door #shorts #viral #news #crime #law #court",
       "description": "In February 2012, a jury in Charlottesville Circuit Court, Virginia, USA, found former University of Virginia lacrosse player George Huguely V guilty of second-degree murder and grand larceny in the May 2010 death of his ex-girlfriend, UVA lacrosse player Yeardley Love, 22. On August 30, 2012, the judge sentenced him to 23 years in prison; the U.S. Supreme Court declined to hear his appeal in 2015.\n\nSource: https://www.nbcnews.com/news/us-news/former-uva-lacrosse-player-huguely-gets-23-years-death-ex-flna972693\n\n#shorts #viral #news #crime #law #court"
     },
-    "image_used": "drafts/huguely_card.png"
+    "image_used": "drafts/huguely_card.png",
+    "rejected_because": "No suitable Wikimedia Commons place photo found after retry (bot fell back to the drawn case card). Owner can add images/huguely.jpg and set status needs_picture to revive."
   },
   {
     "id": "jenkins",
