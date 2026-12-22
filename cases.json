@@ -703,13 +703,14 @@
       "On August 30, 2012, Judge Edward Hogshire sentenced him to 23 years in prison (NBC News/AP, Bloomberg, Wikipedia).",
       "The Court of Appeals of Virginia upheld the conviction, the Supreme Court of Virginia declined his appeal in 2014, and the U.S. Supreme Court refused to hear it on October 5, 2015 (CBS Baltimore/AP, WTVR)."
     ],
-    "status": "needs_picture",
+    "status": "needs_canva",
     "text": {
       "court_case": true,
       "overlay": "**May 3, 2010.** Charlottesville, Virginia. University of Virginia lacrosse player ***Yeardley Love***, **22**, is found dead in her apartment. Prosecutors said her ex-boyfriend, UVA lacrosse player ***George Huguely V***, **kicked in her bedroom door** and **slammed her head against the wall**. He also stole a **computer** from her apartment. Charlottesville Circuit Court, USA: __guilty of second-degree murder__ and grand larceny, __23 years in prison__. The U.S. Supreme Court refused to hear his appeal. Was 23 years enough? **Subscribe for more!**",
       "title": "Two UVA lacrosse players. One kicked-in door #shorts #viral #news #crime #law #court",
       "description": "In February 2012, a jury in Charlottesville Circuit Court, Virginia, USA, found former University of Virginia lacrosse player George Huguely V guilty of second-degree murder and grand larceny in the May 2010 death of his ex-girlfriend, UVA lacrosse player Yeardley Love, 22. On August 30, 2012, the judge sentenced him to 23 years in prison; the U.S. Supreme Court declined to hear his appeal in 2015.\n\nSource: https://www.nbcnews.com/news/us-news/former-uva-lacrosse-player-huguely-gets-23-years-death-ex-flna972693\n\n#shorts #viral #news #crime #law #court"
-    }
+    },
+    "image_used": "drafts/huguely_card.png"
   },
   {
     "id": "jenkins",
@@ -737,12 +738,13 @@
       "State psychiatrists said he was sane and faking psychosis; his defense said he has schizophrenia (AP via KSL).",
       "In July 2019 the Nebraska Supreme Court upheld his convictions and death sentences, and in April 2020 the U.S. Supreme Court declined to hear his appeal (3 News Now, KFAB, Wikipedia)."
     ],
-    "status": "needs_picture",
+    "status": "needs_canva",
     "text": {
       "court_case": true,
       "overlay": "**August 2013.** Omaha, Nebraska. ***Nikko Jenkins*** has been out of prison for just **11 days** after a decade behind bars. Then the shootings begin: ***Juan Uribe-Pena*** and ***Jorge Cajiga-Ruiz*** on August 11, ***Curtis Bradford*** on August 19, ***Andrea Kruger*** pulled from her SUV on August 21. **Four murders in ten days.** Douglas County District Court, USA: __four death sentences__. Nebraska's Supreme Court upheld them. State psychiatrists said he was **faking psychosis**. Were they right? **Subscribe for more!**",
       "title": "Out of prison 11 days. Then 4 murders #shorts #viral #news #crime #law #court",
-      "description": "On May 30, 2017, a three-judge panel of the Douglas County District Court in Omaha, Nebraska, USA, sentenced Nikko Jenkins to death for four murders committed in August 2013, after he pleaded no contest. The Nebraska Supreme Court upheld the convictions and death sentences in 2019.\n\nSource: https://www.ksl.com/article/44446847/man-who-killed-4-people-sentenced-to-death-in-nebraska\n\n#shorts #viral #news #crime #law #court"
-    }
+      "description": "On May 30, 2017, a three-judge panel of the Douglas County District Court in Omaha, Nebraska, USA, sentenced Nikko Jenkins to death for four murders committed in August 2013, after he pleaded no contest. The Nebraska Supreme Court upheld the convictions and death sentences in 2019.\n\nSource: https://www.ksl.com/article/44446847/man-who-killed-4-people-sentenced-to-death-in-nebraska\n\nPhoto: \"Omaha skyline, Omaha, Nebraska (66660).jpg\" by Pub. by General Distributors Company, Omaha, Nebraska. \"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass., Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Omaha_skyline,_Omaha,_Nebraska_(66660).jpg)\n\n#shorts #viral #news #crime #law #court"
+    },
+    "image_used": "images/jenkins_commons.jpg"
   }
 ]
