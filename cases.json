@@ -675,5 +675,74 @@
     },
     "image_used": "images/bashara_commons.jpg",
     "rejected_because": "No suitable place photo on Wikimedia Commons after 2 tries: 'Detroit east side alley' returned a photo of Windsor, Ontario (wrong city/country); 'Grosse Pointe Park, Michigan' returned a 1957 photo of police officers (people as main subject). Owner can add images/bashara.jpg and set status back to needs_picture."
+  },
+  {
+    "id": "huguely",
+    "court": "Charlottesville Circuit Court, Virginia, USA",
+    "case_name": "Commonwealth of Virginia v. George W. Huguely V",
+    "outcome": "sentenced",
+    "decided": "2012-08-30",
+    "image_searches": [
+      "Klöckner Stadium University of Virginia",
+      "University of Virginia Rotunda",
+      "Charlottesville Virginia downtown"
+    ],
+    "image_search": "Charlottesville Circuit Court courthouse",
+    "source_url": "https://www.nbcnews.com/news/us-news/former-uva-lacrosse-player-huguely-gets-23-years-death-ex-flna972693",
+    "youtube_evidence": {
+      "summary": "JCS - Criminal Psychology, 'Yeardley's Ex-Boyfriend': about 8.6 million views",
+      "url": "https://www.youtube.com/watch?v=CGuEdN-ju2g",
+      "evidence_page": "https://www.nexlev.io/youtube-stats/@jcs (third-party YouTube stats, read Dec 21, 2026; also vidiq.com shows 8.55M). YouTube itself was blocked this run."
+    },
+    "facts": [
+      "University of Virginia lacrosse player Yeardley Love, 22, was found dead in her apartment near the university in Charlottesville on May 3, 2010 (NBC News/AP, CBS Baltimore/AP).",
+      "Her ex-boyfriend, UVA men's lacrosse player George W. Huguely V, was charged (NBC News/AP, CBS Baltimore/AP).",
+      "Prosecutors said Huguely kicked in her bedroom door and slammed her head against the wall (NBC News/AP).",
+      "He was also convicted of grand larceny for stealing a computer from her apartment (NBC News/AP).",
+      "On February 22, 2012, a Charlottesville jury found him guilty of second-degree murder and grand larceny and recommended 26 years (CBS Baltimore, Washington Times/AP).",
+      "On August 30, 2012, Judge Edward Hogshire sentenced him to 23 years in prison (NBC News/AP, Bloomberg, Wikipedia).",
+      "The Court of Appeals of Virginia upheld the conviction, the Supreme Court of Virginia declined his appeal in 2014, and the U.S. Supreme Court refused to hear it on October 5, 2015 (CBS Baltimore/AP, WTVR)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**May 3, 2010.** Charlottesville, Virginia. University of Virginia lacrosse player ***Yeardley Love***, **22**, is found dead in her apartment. Prosecutors said her ex-boyfriend, UVA lacrosse player ***George Huguely V***, **kicked in her bedroom door** and **slammed her head against the wall**. He also stole a **computer** from her apartment. Charlottesville Circuit Court, USA: __guilty of second-degree murder__ and grand larceny, __23 years in prison__. The U.S. Supreme Court refused to hear his appeal. Was 23 years enough? **Subscribe for more!**",
+      "title": "Two UVA lacrosse players. One kicked-in door #shorts #viral #news #crime #law #court",
+      "description": "In February 2012, a jury in Charlottesville Circuit Court, Virginia, USA, found former University of Virginia lacrosse player George Huguely V guilty of second-degree murder and grand larceny in the May 2010 death of his ex-girlfriend, UVA lacrosse player Yeardley Love, 22. On August 30, 2012, the judge sentenced him to 23 years in prison; the U.S. Supreme Court declined to hear his appeal in 2015.\n\nSource: https://www.nbcnews.com/news/us-news/former-uva-lacrosse-player-huguely-gets-23-years-death-ex-flna972693\n\n#shorts #viral #news #crime #law #court"
+    }
+  },
+  {
+    "id": "jenkins",
+    "court": "District Court of Douglas County (three-judge panel), Omaha, Nebraska, USA",
+    "case_name": "State of Nebraska v. Nikko Jenkins",
+    "outcome": "sentenced",
+    "decided": "2017-05-30",
+    "image_searches": [
+      "Spring Lake Park Omaha",
+      "Omaha Nebraska skyline"
+    ],
+    "image_search": "Douglas County Courthouse Omaha",
+    "source_url": "https://www.ksl.com/article/44446847/man-who-killed-4-people-sentenced-to-death-in-nebraska",
+    "youtube_evidence": {
+      "summary": "That Chapter, 'The Disturbing Case of Nikko Jenkins': about 4.95 million views",
+      "url": "https://www.youtube.com/watch?v=r4jfXCodeW4",
+      "evidence_page": "https://vidiq.com/youtube-stats/channel/@thatchapter/ (third-party YouTube stats, read Dec 21, 2026). YouTube itself was blocked this run."
+    },
+    "facts": [
+      "Nikko Jenkins was released from a Nebraska prison 11 days before the first killings, after serving 10 years for two carjackings (AP via KSL).",
+      "On August 11, 2013, Juan Uribe-Pena and Jorge Cajiga-Ruiz were shot dead in Omaha; Curtis Bradford was killed on August 19 and Andrea Kruger on August 21 (AP via KSL, Wikipedia).",
+      "Andrea Kruger was pulled from her SUV, shot four times, and her vehicle was taken (AP via KSL).",
+      "Jenkins pleaded no contest in 2014 to four counts of first-degree murder; sentencing was delayed for years over competency concerns (AP via KSL, WOWT/3 News Now).",
+      "On May 30, 2017, a three-judge panel in Douglas County District Court sentenced him to death on each of the four murder counts, plus at least 450 years on weapons counts (AP via KSL, KFAB).",
+      "State psychiatrists said he was sane and faking psychosis; his defense said he has schizophrenia (AP via KSL).",
+      "In July 2019 the Nebraska Supreme Court upheld his convictions and death sentences, and in April 2020 the U.S. Supreme Court declined to hear his appeal (3 News Now, KFAB, Wikipedia)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**August 2013.** Omaha, Nebraska. ***Nikko Jenkins*** has been out of prison for just **11 days** after a decade behind bars. Then the shootings begin: ***Juan Uribe-Pena*** and ***Jorge Cajiga-Ruiz*** on August 11, ***Curtis Bradford*** on August 19, ***Andrea Kruger*** pulled from her SUV on August 21. **Four murders in ten days.** Douglas County District Court, USA: __four death sentences__. Nebraska's Supreme Court upheld them. State psychiatrists said he was **faking psychosis**. Were they right? **Subscribe for more!**",
+      "title": "Out of prison 11 days. Then 4 murders #shorts #viral #news #crime #law #court",
+      "description": "On May 30, 2017, a three-judge panel of the Douglas County District Court in Omaha, Nebraska, USA, sentenced Nikko Jenkins to death for four murders committed in August 2013, after he pleaded no contest. The Nebraska Supreme Court upheld the convictions and death sentences in 2019.\n\nSource: https://www.ksl.com/article/44446847/man-who-killed-4-people-sentenced-to-death-in-nebraska\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
