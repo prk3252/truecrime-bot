@@ -739,7 +739,7 @@
       "State psychiatrists said he was sane and faking psychosis; his defense said he has schizophrenia (AP via KSL).",
       "In July 2019 the Nebraska Supreme Court upheld his convictions and death sentences, and in April 2020 the U.S. Supreme Court declined to hear his appeal (3 News Now, KFAB, Wikipedia)."
     ],
-    "status": "exported",
+    "status": "drafted",
     "text": {
       "court_case": true,
       "overlay": "**August 2013.** Omaha, Nebraska. ***Nikko Jenkins*** has been out of prison for just **11 days** after a decade behind bars. Then the shootings begin: ***Juan Uribe-Pena*** and ***Jorge Cajiga-Ruiz*** on August 11, ***Curtis Bradford*** on August 19, ***Andrea Kruger*** pulled from her SUV on August 21. **Four murders in ten days.** Douglas County District Court, USA: __four death sentences__. Nebraska's Supreme Court upheld them. State psychiatrists said he was **faking psychosis**. Were they right? **Subscribe for more!**",
@@ -748,8 +748,7 @@
     },
     "canva_design_id": "DAHee81Txm4",
     "image": "images/jenkins.jpg",
-    "image_used": "images/jenkins.jpg",
-    "canva_export_url": "https://export-download.canva.com/1Txm4/DAHee81Txm4/-1/0-2a2702fab4e14d549476a9f18badf420.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T133739Z&X-Amz-Expires=27049&X-Amz-Signature=aa8332921f75f69c7f9fb2b3df5981d1f391ccfb2d5b08961e7cb45a8bb599b1&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2021%3A08%3A28%20GMT"
+    "image_used": "images/jenkins.jpg"
   },
   {
     "id": "tronnes",
@@ -777,7 +776,7 @@
       "Tronnes was arrested about four months after her death (NBC News, CBS News).",
       "On October 18, 2023, an Orange County jury convicted him of first-degree murder after less than five hours of deliberation, and he was sentenced to life in prison (AP via CBS News, NBC News, FOX 35 Orlando)."
     ],
-    "status": "exported",
+    "status": "drafted",
     "text": {
       "court_case": true,
       "overlay": "**April 24, 2018.** Orlando, Florida. ***David Tronnes*** calls 911: he says he found his wife ***Shanti Cooper-Tronnes***, 39, in the **bathtub**. But the medical examiner sees **facial injuries, blood and bruises around her eyes**. Prosecutors say she was **beaten and strangled** in the bedroom, and he **tried to clean up** before police arrived. The dispute? She refused to appear on a **home-renovation TV show**. Orange County, Florida, USA: __guilty of first-degree murder__ and __life in prison__. How did the evidence expose him? **Subscribe for more!**",
@@ -786,7 +785,6 @@
     },
     "canva_design_id": "DAHee3WpAoA",
     "image": "images/tronnes.jpg",
-    "image_used": "images/tronnes.jpg",
-    "canva_export_url": "https://export-download.canva.com/WpAoA/DAHee3WpAoA/-1/0-e1d3cb304f5c47a692de4e2492bf10a3.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261222%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T184735Z&X-Amz-Expires=8497&X-Amz-Signature=bd25eed3697bd603a9faf91f763c0ec9a7dac96d5d4db2a71342ccaae03c7098&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Tue%2C%2022%20Dec%202026%2021%3A09%3A12%20GMT"
+    "image_used": "images/tronnes.jpg"
   }
 ]
