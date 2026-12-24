@@ -787,5 +787,75 @@
     "canva_design_id": "DAHee3WpAoA",
     "image": "images/tronnes.jpg",
     "image_used": "images/tronnes.jpg"
+  },
+  {
+    "id": "patterson",
+    "court": "Supreme Court of Victoria (trial at Morwell; Court of Appeal in Melbourne), Australia",
+    "case_name": "R v Erin Patterson / Patterson v The King [2026] VSCA 253",
+    "outcome": "sentenced",
+    "decided": "2026-10-30",
+    "image_searches": [
+      "Leongatha",
+      "Leongatha Victoria",
+      "Latrobe Valley Law Courts Morwell"
+    ],
+    "image_search": "Supreme Court of Victoria Melbourne",
+    "source_url": "https://www.aljazeera.com/news/2025/7/7/australian-woman-guilty-of-mushroom-murders-all-to-know",
+    "youtube_evidence": {
+      "summary": "That Chapter, 'Family Dinner Turns Fatal as Jealous Ex Poisons Entire Family | Erin Patterson' (Dec 5, 2023): about 1.1 million views",
+      "url": "https://www.youtube.com/watch?v=9pPPUjSIqvY",
+      "evidence_page": "https://rosetta.to/u/thatchapter/family-dinner-turns-fatal-as-jealous-ex-poisons-entire-family-erin-patterson (1.1M views), read Dec 23, 2026. Also How To Cook That, 'The Deadly Lunch: How Science Uncovered a Murder' (548K). YouTube itself was blocked this run."
+    },
+    "facts": [
+      "On July 29, 2023, Erin Patterson served beef Wellington for lunch to four relatives at her home in Leongatha, Victoria, Australia (Al Jazeera, ITV News).",
+      "Don and Gail Patterson, both 70, and Heather Wilkinson, 66, died; pastor Ian Wilkinson survived after weeks in hospital (Al Jazeera, ITV News).",
+      "Traces of death cap mushrooms were found in a food dehydrator she dumped at a landfill, and she had lied to police about owning a dehydrator (Al Jazeera, ITV News).",
+      "On July 7, 2025, after a nine-week Supreme Court of Victoria trial in Morwell, a jury found her guilty of three murders and one attempted murder (Al Jazeera, ITV News).",
+      "In September 2025, Justice Christopher Beale sentenced her to life in prison with a 33-year non-parole period (SBS News, Supreme Court of Victoria).",
+      "On October 30, 2026, Victoria's Court of Appeal dismissed her appeal against the convictions and upheld the prosecution's sentence appeal, removing the non-parole period so she must serve life without parole (Supreme Court of Victoria judgment summary [2026] VSCA 253, Variety Australia).",
+      "In late November 2026 she filed an application for special leave to appeal to the High Court of Australia; her convictions stand (The Star/Reuters, The Nightly)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**July 29, 2023.** Leongatha, Australia. ***Erin Patterson*** serves **beef Wellington** to four relatives. ***Don*** and ***Gail Patterson***, both 70, and ***Heather Wilkinson***, 66, **die**. Pastor ***Ian Wilkinson*** survives after weeks in hospital. Investigators find **death cap mushroom** traces in a **food dehydrator** she dumped at a landfill. Supreme Court of Victoria, Australia: __guilty of three murders and one attempted murder__. In October 2026, the Court of Appeal removes her parole: __life without parole__. Why did she lie about the dehydrator? **Subscribe for more!**",
+      "title": "A family lunch. Three dead. Life without parole #shorts #viral #news #crime #law #court",
+      "description": "In July 2025, a jury in the Supreme Court of Victoria, Australia, found Erin Patterson guilty of three murders and one attempted murder after a death cap mushroom lunch in Leongatha in July 2023. On October 30, 2026, Victoria's Court of Appeal upheld the convictions and resentenced her to life imprisonment without parole.\n\nSource: https://www.aljazeera.com/news/2025/7/7/australian-woman-guilty-of-mushroom-murders-all-to-know\n\n#shorts #viral #news #crime #law #court"
+    }
+  },
+  {
+    "id": "kohberger",
+    "court": "District Court of the State of Idaho (Latah County case, moved to the Ada County Courthouse, Boise), USA",
+    "case_name": "State of Idaho v. Bryan Kohberger",
+    "outcome": "sentenced",
+    "decided": "2025-07-23",
+    "image_searches": [
+      "University of Idaho",
+      "Moscow Idaho",
+      "Moscow, Idaho Main Street"
+    ],
+    "image_search": "Ada County Courthouse Boise",
+    "source_url": "https://www.pbs.org/newshour/nation/bryan-kohberger-sentenced-to-life-in-prison-for-murder-of-4-university-of-idaho-students",
+    "youtube_evidence": {
+      "summary": "That Chapter, 'The Case of Bryan Kohberger' (Apr 7, 2023): about 1.6 million views",
+      "url": "https://www.youtube.com/watch?v=Jwbuc6RJWqw",
+      "evidence_page": "https://rosetta.to/u/thatchapter/the-case-of-bryan-kohberger (1.6M views), read Dec 23, 2026. YouTube itself was blocked this run."
+    },
+    "facts": [
+      "Early on November 13, 2022, University of Idaho students Madison Mogen, Kaylee Goncalves, Xana Kernodle and Ethan Chapin were stabbed to death in a rental home in Moscow, Idaho (PBS NewsHour/AP, CBS News, ABC7).",
+      "DNA from a single male source on a knife sheath left at the scene was matched to Bryan Kohberger (CBS News, PBS NewsHour/AP).",
+      "Prosecutors also had surveillance video of his car and cellphone data placing him near the killings (CBS News, PBS NewsHour/AP).",
+      "On July 2, 2025, at the Ada County Courthouse in Boise, Kohberger pleaded guilty to four counts of first-degree murder and one count of burglary in a deal that spared him the death penalty (CBS News, NPR, PBS NewsHour/AP).",
+      "On July 23, 2025, Judge Steven Hippler sentenced him to four consecutive life terms without parole plus 10 years for burglary (CBS News, PBS NewsHour/AP, NPR).",
+      "Kohberger waived his right to appeal as part of the deal, and his motive remains unknown (CBS News, PBS NewsHour/AP).",
+      "As of December 2026 he has a pending post-conviction petition seeking to withdraw his plea; his convictions and sentences stand (WJLA/Sinclair, Court TV)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**November 13, 2022.** Moscow, Idaho. Four University of Idaho students, ***Madison Mogen***, ***Kaylee Goncalves***, ***Xana Kernodle*** and ***Ethan Chapin***, are **stabbed to death** in a rental home. The key clue: **DNA on a knife sheath** left at the scene, matched to ***Bryan Kohberger***. On July 2, 2025, he **pleads guilty** to avoid the **death penalty**. An Idaho district court in Boise, USA, hands down __four consecutive life sentences without parole__. His motive is **still unknown**. Why did he do it? **Subscribe for more!**",
+      "title": "DNA on a knife sheath tied him to 4 murders #shorts #viral #news #crime #law #court",
+      "description": "On July 23, 2025, an Idaho district court in Boise, USA, sentenced Bryan Kohberger to four consecutive life terms without parole after he pleaded guilty to murdering four University of Idaho students in Moscow, Idaho, in November 2022. He also received 10 years for burglary.\n\nSource: https://www.pbs.org/newshour/nation/bryan-kohberger-sentenced-to-life-in-prison-for-murder-of-4-university-of-idaho-students\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
