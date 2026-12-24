@@ -855,7 +855,7 @@
       "Kohberger waived his right to appeal as part of the deal, and his motive remains unknown (CBS News, PBS NewsHour/AP).",
       "As of December 2026 he has a pending post-conviction petition seeking to withdraw his plea; his convictions and sentences stand (WJLA/Sinclair, Court TV)."
     ],
-    "status": "approved",
+    "status": "posted",
     "text": {
       "court_case": true,
       "overlay": "**November 13, 2022.** Moscow, Idaho. Four University of Idaho students, ***Madison Mogen***, ***Kaylee Goncalves***, ***Xana Kernodle*** and ***Ethan Chapin***, are **stabbed to death** in a rental home. The key clue: **DNA on a knife sheath** left at the scene, matched to ***Bryan Kohberger***. On July 2, 2025, he **pleads guilty** to avoid the **death penalty**. An Idaho district court in Boise, USA, hands down __four consecutive life sentences without parole__. His motive is **still unknown**. Why did he do it? **Subscribe for more!**",
@@ -864,7 +864,8 @@
     },
     "image_used": "images/kohberger.jpg",
     "canva_design_id": "DAHerkcmiqQ",
-    "image": "images/kohberger.jpg"
+    "image": "images/kohberger.jpg",
+    "url": "https://youtube.com/shorts/nXsm6q-Z5Wc"
   },
   {
     "id": "pistorius",
