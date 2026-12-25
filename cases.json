@@ -1011,5 +1011,37 @@
     },
     "image_used": "drafts/rodarte_card.png",
     "canva_design_id": "DAHevO-mHTg"
+  },
+  {
+    "id": "schabusiness",
+    "court": "Brown County Circuit Court, Green Bay, Wisconsin, USA",
+    "case_name": "State of Wisconsin v. Taylor Schabusiness",
+    "outcome": "sentenced",
+    "decided": "2023-09-26",
+    "image_searches": [
+      "Green Bay, Wisconsin",
+      "Green Bay Wisconsin skyline Fox River"
+    ],
+    "image_search": "Brown County Courthouse Green Bay",
+    "source_url": "https://fox6now.com/news/wisconsin-dismemberment-case-green-bay-woman-sentencing",
+    "youtube_evidence": {
+      "summary": "Crime A to Z, 'Suspect Casually Describes Every Detail of Gruesome Act—While Police Try Not to Lose It—Schabusiness': about 4.8 million views (nexlev.io channel stats, 'Most Popular Videos', read Dec 25, 2026). Court TV also covered the trial and sentencing.",
+      "video": "https://www.youtube.com/watch?v=E-NO78_khCE",
+      "evidence_page": "https://www.nexlev.io/youtube-stats/@crimeatoz and https://www.courttv.com/news/wi-v-taylor-schabusiness-house-of-horrors-murder-trial/. YouTube itself was rate-limited this run."
+    },
+    "facts": [
+      "In February 2022, Shad Thyrion was killed and dismembered in a home in Green Bay, Wisconsin (NBC News, Fox6 Milwaukee, WTMJ).",
+      "Taylor Schabusiness was charged with first-degree intentional homicide, mutilating a corpse and third-degree sexual assault (NBC News, Fox6 Milwaukee).",
+      "She pleaded not guilty and not guilty by reason of mental disease or defect (NBC News, WTMJ).",
+      "In July 2023 she was found guilty, and a jury rejected her insanity plea, finding she was not mentally ill when she committed the killing (NBC News, WTMJ).",
+      "On September 26, 2023, Brown County Circuit Judge Thomas Walsh sentenced her to life in prison without the possibility of parole, plus consecutive prison terms for the other two charges (Fox6 Milwaukee, WTMJ, NBC News)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**February 2022.** In a home in Green Bay, Wisconsin, ***Shad Thyrion*** is killed and his body **dismembered**. ***Taylor Schabusiness*** is charged. She pleads **not guilty by reason of mental disease**, but in July 2023 a jury rejects it: she was not mentally ill at the time. Convicted of __first-degree intentional homicide__, mutilating a corpse and sexual assault, she is sentenced by Brown County Circuit Court in Wisconsin, USA, to __life in prison without parole__. Why did her insanity defense fail? **Subscribe for more!**",
+      "title": "Her insanity defense failed: life without parole #shorts #viral #news #crime #law #court",
+      "description": "Taylor Schabusiness was convicted of first-degree intentional homicide, mutilating a corpse and third-degree sexual assault in the February 2022 killing of Shad Thyrion in Green Bay, Wisconsin, after a jury rejected her insanity plea. On September 26, 2023, Brown County Circuit Court in Wisconsin, USA, sentenced her to life in prison without the possibility of parole.\n\nSource: https://fox6now.com/news/wisconsin-dismemberment-case-green-bay-woman-sentencing\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
