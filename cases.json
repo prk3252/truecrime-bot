@@ -939,5 +939,38 @@
     },
     "image_used": "images/dahmer_commons.jpg",
     "canva_design_id": "DAHesHesYaM"
+  },
+  {
+    "id": "mcgillvary",
+    "court": "Superior Court of New Jersey, Law Division, Union County (Elizabeth), New Jersey, USA",
+    "case_name": "State of New Jersey v. Caleb L. McGillvary",
+    "outcome": "sentenced",
+    "decided": "2019-05-30",
+    "image_searches": [
+      "Clark, New Jersey",
+      "Clark New Jersey Union County"
+    ],
+    "image_search": "Union County Courthouse Elizabeth New Jersey",
+    "source_url": "https://www.cbsnews.com/news/kai-the-hitchhiker-caleb-mcgillvary-sentenced-to-57-years-beating-death-today-2019-05-30/",
+    "youtube_evidence": {
+      "summary": "Jessob Reisbeck's upload of the 'Kai the hatchet-wielding hitchhiker' TV interview (Feb 2, 2013): over 8.6 million views as of Oct 19, 2025 (Wikipedia, citing the YouTube video); AP also reports the interview 'has been viewed millions of times online'. Netflix documentary 'The Hatchet Wielding Hitchhiker' (Jan 2023).",
+      "evidence_page": "https://en.wikipedia.org/wiki/Kai_the_Hitchhiker and AP via KSL https://www.ksl.com/article/46563388, read Dec 24, 2026. YouTube itself was rate-limited this run."
+    },
+    "facts": [
+      "A few months before the killing, Caleb McGillvary became an internet hero after a TV interview, viewed millions of times online, in which he described using a hatchet to stop an attack on a California utility worker (AP, CBS News).",
+      "In May 2013, Joseph Galfy, a 73-year-old lawyer, was found beaten to death in his home in Clark, Union County, New Jersey (AP, ABC7 New York, CBS News).",
+      "McGillvary, a Canadian who had met Galfy in New York and stayed at his home, was arrested days later in Philadelphia (AP, CBS News).",
+      "He claimed self-defense against a sexual assault; prosecutors said his statements were inconsistent (AP, CBS News).",
+      "In April 2019, after a four-week trial, a jury convicted him of murder (AP, ABC7 New York).",
+      "On May 30, 2019, the Superior Court of New Jersey in Union County sentenced him to 57 years in prison, at least 85% to be served (AP, CBS News).",
+      "In August 2021, a New Jersey appeals court upheld his conviction (AP via Global News, NBC New York)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**2013.** ***Caleb McGillvary*** becomes an internet hero: a TV interview, viewed **millions of times**, shows him describing using a **hatchet** to stop an attack. Months later, lawyer ***Joseph Galfy***, 73, is found **beaten to death** in his home in Clark, New Jersey. McGillvary, who had stayed there, claims self-defense. In April 2019, a jury finds him __guilty of murder__. The Superior Court of New Jersey in Union County, USA, sentences him to __57 years in prison__. How did a viral hero end up here? **Subscribe for more!**",
+      "title": "Viral hatchet hero got 57 years for murder #shorts #viral #news #crime #law #court",
+      "description": "Caleb McGillvary, known online as \"Kai the Hitchhiker\", was sentenced to 57 years in prison by the Superior Court of New Jersey in Union County, USA, on May 30, 2019, after a jury convicted him of murdering lawyer Joseph Galfy in 2013. A New Jersey appeals court upheld the conviction in August 2021.\n\nSource: https://www.cbsnews.com/news/kai-the-hitchhiker-caleb-mcgillvary-sentenced-to-57-years-beating-death-today-2019-05-30/\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
