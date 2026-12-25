@@ -974,5 +974,40 @@
     },
     "image_used": "images/mcgillvary_commons.jpg",
     "canva_design_id": "DAHes8mRWcU"
+  },
+  {
+    "id": "rodarte",
+    "court": "Circuit Court of the Fourth Judicial Circuit, Duval County (Jacksonville), Florida, USA",
+    "case_name": "State of Florida v. Lee Rodarte Jr.",
+    "outcome": "sentenced",
+    "decided": "2021-03-11",
+    "image_searches": [
+      "Mandarin, Jacksonville",
+      "Mandarin Jacksonville Florida",
+      "Jacksonville Florida skyline"
+    ],
+    "image_search": "Duval County Courthouse Jacksonville",
+    "source_url": "https://www.news4jax.com/news/local/2021/03/11/jacksonville-man-who-murdered-bonefish-grill-co-worker-faces-sentencing-today",
+    "youtube_evidence": {
+      "summary": "JCS - Criminal Psychology, 'The Case of Lee Rodarte': about 21 million views (nexlev.io channel stats, 'Most Popular Videos', read Dec 25, 2026). Vice also lists the Lee Rodarte video among JCS's viral true-crime breakdowns.",
+      "video": "https://www.youtube.com/watch?v=L0H6xYwMQnk",
+      "evidence_page": "https://www.nexlev.io/youtube-stats/@jcs and https://vice.com/en/article/7kvgdz/jcs-criminal-investigation-true-crime-youtube-videos-viral. YouTube itself was rate-limited this run."
+    },
+    "facts": [
+      "On August 2, 2017, Savannah Gold, 21, left home for work at the Bonefish Grill in Mandarin, Jacksonville, Florida, but never arrived (State Attorney's Office 4th Circuit, News4Jax, Action News Jax).",
+      "Surveillance video showed her getting into the car of co-worker Lee Rodarte, whom she had dated, in the restaurant parking lot; a struggle followed and he drove away with her inside (State Attorney's Office, Action News Jax, News4Jax).",
+      "Rodarte first denied involvement, then confessed to killing her and led police to her body (Action News Jax, News4Jax).",
+      "Her burned body was recovered from a pond on Jacksonville's Westside (News4Jax, First Coast News, Oxygen).",
+      "A judge and the appeals court rejected his 'stand your ground' self-defense claim (News4Jax, First Coast News).",
+      "In February 2021 he pleaded guilty to second-degree murder under a negotiated deal (State Attorney's Office, Oxygen, Action News Jax).",
+      "On March 11, 2021, Judge Jeb Branham of Florida's Fourth Judicial Circuit sentenced him to 40 years in prison, with credit for time served (State Attorney's Office, Action News Jax, News4Jax)."
+    ],
+    "status": "needs_picture",
+    "text": {
+      "court_case": true,
+      "overlay": "**August 2, 2017.** ***Savannah Gold***, 21, arrives for her shift at a Bonefish Grill in Jacksonville, Florida, but never walks in. Surveillance video shows her getting into co-worker ***Lee Rodarte***'s car, a **struggle**, then the car driving away. Rodarte, who had dated her, confesses and leads police to her **burned body** in a pond. In 2021 he __pleads guilty to second-degree murder__. Florida's Fourth Judicial Circuit Court in Duval County, USA, sentences him to __40 years in prison__. How did one parking-lot camera expose him? **Subscribe for more!**",
+      "title": "She got into his car and never came back #shorts #viral #news #crime #law #court",
+      "description": "Lee Rodarte Jr. pleaded guilty to the second-degree murder of his co-worker Savannah Gold, 21, who vanished on her way into a Jacksonville, Florida, restaurant in August 2017. On March 11, 2021, the Circuit Court of Florida's Fourth Judicial Circuit in Duval County, USA, sentenced him to 40 years in prison.\n\nSource: https://www.news4jax.com/news/local/2021/03/11/jacksonville-man-who-murdered-bonefish-grill-co-worker-faces-sentencing-today\n\n#shorts #viral #news #crime #law #court"
+    }
   }
 ]
